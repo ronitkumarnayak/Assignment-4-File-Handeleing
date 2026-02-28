@@ -1,1 +1,6 @@
 # Assignment-4-File-Handeleing
+1.Read a File and Handle Error
+This repository contains a simple Python program that reads the contents of a text file (sample.txt) and displays each line along with its corresponding line number. The script demonstrates basic file handling using a context manager (with open) and includes error handling through a try-except block to prevent the program from crashing if the file does not exist. Designed as a beginner-friendly example, the project helps users understand how to work with file input, iterate through file data efficiently using enumerate(), and implement clean exception handling in Python without relying on external libraries.
+
+2.Write and Append Data to a File 
+This repository contains a Python script that demonstrates basic file handling operations by allowing users to write, append, and read text from a file. The program first takes user input and writes it to output.txt, then accepts additional input to append new content without overwriting existing data. Finally, it reads and displays the complete contents of the file, showing how data changes over time. The project is designed as a beginner-friendly example to help understand file modes (w, a, and r), user input handling, and simple file manipulation in Python without using external libraries.
