@@ -1,6 +1,4 @@
-
 text_write = input("Enter text to write to the file: ")
-
 with open("output.txt", "w") as file:
     file.write(text_write + "\n")
 
@@ -15,4 +13,5 @@ print("\nFinal content of output.txt:")
 
 with open("output.txt", "r") as file:
     content = file.read()
+
     print(content)
